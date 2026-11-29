@@ -38,7 +38,7 @@ Base values: 100 MVA and 10 kV.
 3. Run the program:
 
    ```
-   python NR_GS_LoadFlow.py
+   python NR_LoadFlow.py
    ```
 
 Results are printed in the console and the graphs open in one window.
@@ -56,7 +56,14 @@ Results are printed in the console and the graphs open in one window.
 
 Both methods give the same answer. Newton-Raphson needs far fewer iterations, but it has to build the Jacobian each time. Gauss-Seidel is simpler but slower.
 
+## Graphs
+
+The program shows all graphs in one window:
+
+![Load flow graphs](Figure.png)
+
 ## Files
 
-- `NR_GS_LoadFlow.py` – the Python program
+- `NR_LoadFlow.py` – the Python program
+- `Figure.png` – picture of the graphs shown in this README
 - `NR_LoadFlow_Report.docx` – the report (optional, add if you upload it)
