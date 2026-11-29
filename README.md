@@ -38,7 +38,7 @@ Base values: 100 MVA and 10 kV.
 3. Run the program:
 
    ```
-   python NR_LoadFlow.py
+   python 3bus_LoadFlow_assignment.py
    ```
 
 Results are printed in the console and the graphs open in one window.
