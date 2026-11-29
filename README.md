@@ -64,6 +64,6 @@ The program shows all graphs in one window:
 
 ## Files
 
-- `NR_LoadFlow.py` – the Python program
+- `3bus_LoadFlow_assignment` – the Python program
 - `Figure.png` – picture of the graphs shown in this README
 - `NR_LoadFlow_Report.docx` – the report 
